@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worlds of Wonder - Water Resort & Adventure Park</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                <i class="bi bi-water me-2"></i>Worlds of Wonder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#attractions">Attractions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <a class="btn btn-light text-primary px-4 py-2 ms-2 rounded-pill fw-semibold" href="booking.html" style="white-space: nowrap;">
+                            <i class="bi bi-calendar-check me-1"></i>Book Now
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Image Slider Section -->
+    <section class="hero-slider-section position-relative">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&h=1080&fit=crop" 
+                         class="d-block w-100 carousel-image" alt="Water Slides">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                        <h1 class="display-2 fw-bold mb-4 animate-slide-up">Dive into the Ultimate Water Adventure!</h1>
+                        <p class="lead fs-3 mb-5 animate-slide-up-delay">Experience thrilling water slides and endless fun</p>
+                        <div class="d-flex gap-3 flex-wrap justify-content-center animate-slide-up-delay-2">
+                            <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg pulse-animation">
+                                <i class="bi bi-ticket-perforated me-2"></i>Book Your Tickets
+                            </a>
+                            <a href="#attractions" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">
+                                <i class="bi bi-play-circle me-2"></i>Explore Attractions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&h=1080&fit=crop" 
+                         class="d-block w-100 carousel-image" alt="Wave Pool">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                        <h1 class="display-2 fw-bold mb-4">Massive Wave Pool Experience</h1>
+                        <p class="lead fs-3 mb-5">Feel the ocean waves right here at Worlds of Wonder</p>
+                        <div class="d-flex gap-3 flex-wrap justify-content-center">
+                            <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg">
+                                <i class="bi bi-ticket-perforated me-2"></i>Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1594736797933-d0cbc0b0c0a0?w=1920&h=1080&fit=crop" 
+                         class="d-block w-100 carousel-image" alt="Water Park">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                        <h1 class="display-2 fw-bold mb-4">50+ Amazing Attractions</h1>
+                        <p class="lead fs-3 mb-5">Something exciting for everyone in the family</p>
+                        <div class="d-flex gap-3 flex-wrap justify-content-center">
+                            <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg">
+                                <i class="bi bi-ticket-perforated me-2"></i>Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&h=1080&fit=crop" 
+                         class="d-block w-100 carousel-image" alt="Family Fun">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+                        <h1 class="display-2 fw-bold mb-4">Create Unforgettable Memories</h1>
+                        <p class="lead fs-3 mb-5">Perfect destination for family fun and adventure</p>
+                        <div class="d-flex gap-3 flex-wrap justify-content-center">
+                            <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg">
+                                <i class="bi bi-ticket-perforated me-2"></i>Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="attractions" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">Amazing Attractions</h2>
+                <p class="lead text-muted">Discover our world-class water attractions</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100 text-center p-4 rounded-4 shadow-sm animate-on-scroll">
+                        <div class="feature-icon-wrapper mb-4">
+                            <i class="bi bi-water feature-icon"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Water Slides</h4>
+                        <p class="text-muted">Thrilling slides for all ages, from gentle family slides to extreme adrenaline-pumping drops</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100 text-center p-4 rounded-4 shadow-sm animate-on-scroll">
+                        <div class="feature-icon-wrapper mb-4">
+                            <i class="bi bi-sun feature-icon"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Wave Pool</h4>
+                        <p class="text-muted">Experience ocean-like waves in our massive wave pool with perfect surf conditions</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100 text-center p-4 rounded-4 shadow-sm animate-on-scroll">
+                        <div class="feature-icon-wrapper mb-4">
+                            <i class="bi bi-arrow-down-circle feature-icon"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Lazy River</h4>
+                        <p class="text-muted">Relax and float along our scenic lazy river, perfect for unwinding and taking in the views</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100 text-center p-4 rounded-4 shadow-sm animate-on-scroll">
+                        <div class="feature-icon-wrapper mb-4">
+                            <i class="bi bi-people feature-icon"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Kids Zone</h4>
+                        <p class="text-muted">Safe and fun water play areas designed specifically for children with interactive features</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="py-5 bg-gradient text-white" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Special Offers & Promotions</h2>
+                <p class="lead">Don't miss out on these amazing deals!</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="offer-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll border border-warning border-3">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-danger fs-6">HOT DEAL</span>
+                            <i class="bi bi-gift-fill display-4 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Family Package</h4>
+                        <p class="text-muted mb-3">Get 20% off when booking for 4 or more people</p>
+                        <div class="h5 fw-bold text-primary mb-0">Save up to $50</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="offer-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-success fs-6">NEW</span>
+                            <i class="bi bi-calendar-week-fill display-4 text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Weekday Special</h4>
+                        <p class="text-muted mb-3">Visit Monday-Thursday and get 15% discount</p>
+                        <div class="h5 fw-bold text-primary mb-0">Perfect for Groups</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="offer-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge bg-info fs-6">LIMITED</span>
+                            <i class="bi bi-star-fill display-4 text-warning"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Early Bird Special</h4>
+                        <p class="text-muted mb-3">Book 7 days in advance and save 10%</p>
+                        <div class="h5 fw-bold text-primary mb-0">Book Early & Save</div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg">
+                    <i class="bi bi-tag-fill me-2"></i>Claim Your Offer Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">Gallery</h2>
+                <p class="lead text-muted">See what awaits you at Worlds of Wonder</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop" 
+                             alt="Water Slide" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Thrilling Slides</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop" 
+                             alt="Wave Pool" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Wave Pool</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1594736797933-d0cbc0b0c0a0?w=800&h=600&fit=crop" 
+                             alt="Water Park" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Adventure Awaits</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop" 
+                             alt="Lazy River" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Lazy River</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800&h=600&fit=crop" 
+                             alt="Water Fun" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Water Fun</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=600&fit=crop" 
+                             alt="Family Fun" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Family Fun</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop&q=80" 
+                             alt="Splash Zone" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Splash Zone</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="gallery-item rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop&q=80" 
+                             alt="Extreme Slides" class="img-fluid w-100 gallery-image">
+                        <div class="gallery-overlay">
+                            <h5 class="text-white fw-bold">Extreme Slides</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">What Our Visitors Say</h2>
+                <p class="lead text-muted">Real experiences from happy families</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100 animate-on-scroll">
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted mb-4">"Amazing experience! The kids had a blast and we'll definitely be back. The facilities are clean and the staff is super friendly."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <span class="fw-bold">SM</span>
+                            </div>
+                            <div>
+                                <div class="fw-bold">Sarah Mitchell</div>
+                                <small class="text-muted">Family Visitor</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100 animate-on-scroll">
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted mb-4">"Best water park we've ever visited! The wave pool is incredible and the slides are so much fun. Highly recommend!"</p>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar bg-success text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <span class="fw-bold">JD</span>
+                            </div>
+                            <div>
+                                <div class="fw-bold">John Davis</div>
+                                <small class="text-muted">Adventure Seeker</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded-4 shadow-sm h-100 animate-on-scroll">
+                        <div class="d-flex mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted mb-4">"Perfect day out for the whole family! Great value for money and the kids zone kept our little ones entertained all day."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="testimonial-avatar bg-warning text-dark rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <span class="fw-bold">MR</span>
+                            </div>
+                            <div>
+                                <div class="fw-bold">Maria Rodriguez</div>
+                                <small class="text-muted">Parent</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">Fun Facts About Worlds of Wonder</h2>
+                <p class="lead text-muted">Discover amazing facts about our water resort</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="fact-card text-center p-4 rounded-4 bg-primary text-white shadow-lg animate-on-scroll">
+                        <i class="bi bi-droplet-fill display-3 mb-3"></i>
+                        <h3 class="display-4 fw-bold mb-2">2.5M</h3>
+                        <p class="mb-0">Gallons of Water</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="fact-card text-center p-4 rounded-4 bg-success text-white shadow-lg animate-on-scroll">
+                        <i class="bi bi-people-fill display-3 mb-3"></i>
+                        <h3 class="display-4 fw-bold mb-2">50K+</h3>
+                        <p class="mb-0">Happy Visitors Monthly</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="fact-card text-center p-4 rounded-4 bg-warning text-dark shadow-lg animate-on-scroll">
+                        <i class="bi bi-trophy-fill display-3 mb-3"></i>
+                        <h3 class="display-4 fw-bold mb-2">15</h3>
+                        <p class="mb-0">Years of Excellence</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="fact-card text-center p-4 rounded-4 bg-info text-white shadow-lg animate-on-scroll">
+                        <i class="bi bi-award-fill display-3 mb-3"></i>
+                        <h3 class="display-4 fw-bold mb-2">25+</h3>
+                        <p class="mb-0">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">Upcoming Events</h2>
+                <p class="lead text-muted">Don't miss these exciting events</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="event-card bg-white rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&h=400&fit=crop" 
+                             alt="Summer Splash" class="img-fluid w-100" style="height: 200px; object-fit: cover;">
+                        <div class="p-4">
+                            <span class="badge bg-danger mb-2">Upcoming</span>
+                            <h4 class="fw-bold mb-2">Summer Splash Festival</h4>
+                            <p class="text-muted mb-3">Join us for the biggest summer event with live music, food trucks, and special activities!</p>
+                            <div class="d-flex align-items-center text-muted mb-3">
+                                <i class="bi bi-calendar-event me-2"></i>
+                                <span>July 15-20, 2024</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="event-card bg-white rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&h=400&fit=crop" 
+                             alt="Night Glow" class="img-fluid w-100" style="height: 200px; object-fit: cover;">
+                        <div class="p-4">
+                            <span class="badge bg-primary mb-2">New</span>
+                            <h4 class="fw-bold mb-2">Night Glow Party</h4>
+                            <p class="text-muted mb-3">Experience the park like never before with neon lights, DJ music, and night swimming!</p>
+                            <div class="d-flex align-items-center text-muted mb-3">
+                                <i class="bi bi-calendar-event me-2"></i>
+                                <span>Every Friday Night</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="event-card bg-white rounded-4 overflow-hidden shadow-lg animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=400&fit=crop" 
+                             alt="Kids Day" class="img-fluid w-100" style="height: 200px; object-fit: cover;">
+                        <div class="p-4">
+                            <span class="badge bg-success mb-2">Popular</span>
+                            <h4 class="fw-bold mb-2">Kids Adventure Day</h4>
+                            <p class="text-muted mb-3">Special activities, games, and entertainment designed just for kids. Free face painting included!</p>
+                            <div class="d-flex align-items-center text-muted mb-3">
+                                <i class="bi bi-calendar-event me-2"></i>
+                                <span>Every Saturday</span>
+                            </div>
+                            <a href="booking.html" class="btn btn-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Ticket Pricing</h2>
+                <p class="lead">Choose the perfect ticket for your adventure</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="pricing-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll">
+                        <div class="text-center mb-4">
+                            <i class="bi bi-person-fill display-4 text-primary"></i>
+                            <h3 class="fw-bold mt-3">Adult</h3>
+                            <div class="display-5 fw-bold text-primary my-3">$45</div>
+                            <p class="text-muted">Ages 13 and above</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Full day access</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>All attractions</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Free parking</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="pricing-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll border border-warning border-3">
+                        <div class="text-center mb-4">
+                            <span class="badge bg-warning text-dark position-absolute top-0 start-50 translate-middle px-3 py-2">POPULAR</span>
+                            <i class="bi bi-people-fill display-4 text-primary"></i>
+                            <h3 class="fw-bold mt-3">Child</h3>
+                            <div class="display-5 fw-bold text-primary my-3">$30</div>
+                            <p class="text-muted">Ages 4-12</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Full day access</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Kids zone included</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Parent supervision</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="pricing-card bg-white text-dark rounded-4 p-4 shadow-lg h-100 animate-on-scroll">
+                        <div class="text-center mb-4">
+                            <i class="bi bi-person-badge-fill display-4 text-primary"></i>
+                            <h3 class="fw-bold mt-3">Senior</h3>
+                            <div class="display-5 fw-bold text-primary my-3">$35</div>
+                            <p class="text-muted">Ages 65 and above</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Full day access</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>All attractions</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Special discounts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="booking.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill shadow-lg">
+                    <i class="bi bi-calendar-check me-2"></i>Book Your Tickets Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop" 
+                         alt="Water Resort" class="img-fluid rounded-4 shadow-lg animate-on-scroll">
+                </div>
+                <div class="col-lg-6 animate-on-scroll">
+                    <h2 class="display-4 fw-bold text-primary mb-4">About Worlds of Wonder</h2>
+                    <p class="lead mb-4">
+                        Worlds of Wonder is the premier water resort destination, offering an unforgettable experience 
+                        for families and adventure seekers alike.
+                    </p>
+                    <div class="row g-4 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="stat-icon me-3">
+                                    <i class="bi bi-trophy-fill text-warning display-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="fw-bold mb-0">50+</h3>
+                                    <p class="text-muted mb-0">Attractions</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="stat-icon me-3">
+                                    <i class="bi bi-star-fill text-warning display-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="fw-bold mb-0">5 Star</h3>
+                                    <p class="text-muted mb-0">Rated</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="stat-icon me-3">
+                                    <i class="bi bi-people-fill text-primary display-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="fw-bold mb-0">1M+</h3>
+                                    <p class="text-muted mb-0">Visitors</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="stat-icon me-3">
+                                    <i class="bi bi-shield-check-fill text-success display-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="fw-bold mb-0">100%</h3>
+                                    <p class="text-muted mb-0">Safe</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold text-primary mb-3">Get In Touch</h2>
+                <p class="lead text-muted">We're here to help you plan your perfect day</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 text-center animate-on-scroll">
+                    <div class="contact-card p-4 rounded-4 bg-white shadow-sm h-100">
+                        <i class="bi bi-geo-alt-fill display-4 text-primary mb-3"></i>
+                        <h5 class="fw-bold">Address</h5>
+                        <p class="text-muted">123 Water Park Avenue<br>Adventure City, AC 12345</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center animate-on-scroll">
+                    <div class="contact-card p-4 rounded-4 bg-white shadow-sm h-100">
+                        <i class="bi bi-telephone-fill display-4 text-primary mb-3"></i>
+                        <h5 class="fw-bold">Phone</h5>
+                        <p class="text-muted">(555) 123-4567<br>Mon-Sun: 9 AM - 7 PM</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center animate-on-scroll">
+                    <div class="contact-card p-4 rounded-4 bg-white shadow-sm h-100">
+                        <i class="bi bi-envelope-fill display-4 text-primary mb-3"></i>
+                        <h5 class="fw-bold">Email</h5>
+                        <p class="text-muted">info@worldsofwonder.com<br>support@worldsofwonder.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-water me-2"></i>Worlds of Wonder
+                    </h5>
+                    <p class="text-muted">Your ultimate water adventure destination. Experience the thrill, feel the excitement!</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube fs-4"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#attractions" class="text-muted text-decoration-none">Attractions</a></li>
+                        <li class="mb-2"><a href="#pricing" class="text-muted text-decoration-none">Pricing</a></li>
+                        <li class="mb-2"><a href="booking.html" class="text-muted text-decoration-none">Book Tickets</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Newsletter</h5>
+                    <p class="text-muted">Subscribe to get special offers and updates</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-muted">
+                <p>&copy; 2024 Worlds of Wonder. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
